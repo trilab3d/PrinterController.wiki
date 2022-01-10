@@ -1,15 +1,27 @@
+- [Controller Version 1.1.5](#controller-version-115)
 - [Controller Version 1.1.4](#controller-version-114)
 - [Controller Version 1.1.3](#controller-version-113)
 - [Controller Version 1.1.2](#controller-version-112)
 - [Controller Version 1.1.1](#controller-version-111)
 - [Controller Version 1.1.0](#controller-version-110)
 
+Controller Version 1.1.5
+====================
+
+Bug fixes:
+- Fixed filament purge macro stuck
+
+New features:
+- Added link to full version changelog
+
+Improved:
+- Increasing the current of the FlexPrint extruder motor - increasing the maximum retraction speed
+- Added support for google drive shortcuts
+
 Controller Version 1.1.4
 ====================
 
 Bug fixes:
-- Fixed heater fault protection
-- Fixed Google Drive shareable link input validation
 - Fixed heater fault protection tolerance
 
 New features:

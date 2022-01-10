@@ -1,3 +1,7 @@
+- [Controller Version 1.1.5.dev7](#controller-version-115dev7)
+- [Controller Version 1.1.5.dev3](#controller-version-115dev3)
+- [Controller Version 1.1.5.dev2](#controller-version-115dev2)
+- [Controller Version 1.1.5.dev1](#controller-version-115dev1)
 - [Controller Version 1.1.4.dev12](#controller-version-114dev12)
 - [Controller Version 1.1.4.dev11](#controller-version-114dev11)
 - [Controller Version 1.1.4.dev10](#controller-version-114dev10)
@@ -48,6 +52,31 @@
 - [Controller Version 1.1.1.dev3](#controller-version-111dev3)
 - [Controller Version 1.1.1.dev2](#controller-version-111dev2)
 - [Controller Version 1.1.0](#controller-version-110)
+
+Controller Version 1.1.5.dev7
+====================
+
+New features:
+- Pridano ukladani ukladani Axis skew compensation do config-override.g
+
+Controller Version 1.1.5.dev3
+====================
+
+Improved:
+- Increasing the current of the FlexPrint extruder motor - increasing the maximum retraction speed
+- Added support for google drive shortcuts
+
+Controller Version 1.1.5.dev2
+====================
+
+Bug fixes:
+- Fixed filament purge macro stuck
+
+Controller Version 1.1.5.dev1
+====================
+
+New features:
+- Added link to full version changelog
 
 Controller Version 1.1.4.dev12
 ====================
